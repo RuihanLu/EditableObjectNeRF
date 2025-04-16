@@ -1,4 +1,4 @@
-pytorch-lightning==1.5.4
+pytorch-lightning==2.4.0
 einops==0.3.2
 test-tube==0.7.5
 kornia==0.4.1
